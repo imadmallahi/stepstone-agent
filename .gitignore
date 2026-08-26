@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+logs/
+.DS_Store
+
+# Session et etat du bot (ne jamais versionner)
+stepstone_cookies.json
+stepstone_applied.json
+*_cookies.json
+*_applied.json
+stepstone_external.json
+*_external.json

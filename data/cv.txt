@@ -1,0 +1,86 @@
+AHMED FILALI
+Software System Test Engineer
+
+Email: ahmedfilali35@gmail.com | Phone: +4917684827554 | Address: Netzstr. 76 80992, Munich
+
+PROFESSIONAL SUMMARY
+Software/System Test Engineer with 6+ years of experience in the automotive domain, specializing in HIL-based testing, vehicle testing, and embedded system validation. Proven ability to drive the full testing lifecycle, including test planning, design, execution, defect analysis, defect follow-up, and structured reporting of results. Strong communication skills with experience collaborating effectively across cross-functional and international teams. Focused on ensuring system quality, improving test coverage, and supporting reliable software delivery.
+
+WORK EXPERIENCE
+HOLON GmbH, Germany | 02/2026 – Present
+- E/E Test Engineer (Project: Holon Autonomous Mover)
+• Supervise the activity for requirements elicitation, analysis, and review at feature level for the Holon Autonomous Mover.
+• Responsible for the creation, automation, and execution of feature-level test cases, ensuring alignment with system and safety requirements.
+• Commissioning LabCar test environments, including hardware setup, wiring, and tool integration.
+• Configuring rest bus simulations using CANoe to ensure realistic test conditions.
+• Participate in defining regression test scope (feature-based) for new ECU software releases from suppliers.
+• Collaborate with cross-functional teams to validate feature functionality and ensure seamless integration of ECU updates.
+• Participate in test execution activities in both LabCar environments and real vehicle testing, ensuring end-to-end validation.
+• Monitored test progress, ensured quality standards, and supported defect identification and resolution.
+
+Tools and Technologies: CANoe, CodeBeamer, Preevision, CAPL, Xray, Jira, Confluence
+
+Brose on behalf of Alten Consulting, Germany | 11/2023 – 01/2026
+- Software/System Test Engineer (Project: Volkswagen AVAS eSound)
+• Performed system requirements analysis and review, ensuring completeness, consistency, and testability.
+• Developed, executed, and maintained test cases, including audio testing, cyber security and diagnostic validation.
+• Developed and maintained a test automation framework integrated with GitLab, improving regression testing efficiency and execution stability.
+• Executed test runs and documented results in compliance with Automotive SPICE processes, ensuring process assessment-ready test documentation.
+• Conducted defect analysis and prioritization, including root cause investigation and coordination with stakeholders for resolution and verification.
+• Contributed to test planning and test management activities according to the SW release plan.
+• Executed verification activities according to ASPICE SWE.6 and SYS.5.
+
+- HIL Integration Test Automation (Project: Hyundai Tailgate)
+• Participated in integration test design and review activities.
+• Performed test setup, troubleshooting, and adaptation for new variants and special test scenarios.
+• Developed and maintained test automation solutions, including code development and version management.
+• Analyzed test results, identified bugs, and produced detailed reports and documentation.
+• Collaborated in debug session with different stakeholders.
+
+Tools and Technologies: CANoe, CodeBeamer, ODIS VT System, Windmill, GitLab, SVN, C#, .NET
+
+EDAG GmbH, Germany | 06/2022 – 10/2023
+- Test Engineer (Project: Ciarad platform testing)
+• Conducted diagnostic and network testing for ECUs across a common platform.
+• Developed and executed rest bus simulations using CANoe.
+• Analyzed test reports and communication traces to identify defects and inconsistencies.
+• Reported, tracked, and managed issues using the KPM platform.
+• Led and contributed to error analysis discussions with cross-functional stakeholders.
+• Collaborated with multidisciplinary teams to perform root cause analysis of defects.
+
+Tools and Technologies: CANoe, Jira, Confluence, DANTE, Wireshark, CAPL
+
+Lear Corporation, Morocco | 02/2020 – 05/2022
+- Software/System Test Engineer (Project: AUDI/Porsche Gateway)
+• Responsible for testing diagnostics and programming.
+• Review requirements and test cases.
+• Requirements analysis, Test cases creation and execution.
+• Test cases automation with CAPL.
+• Report analysis, defect reporting, evaluation and tracking.
+
+- Build Engineer (Project: Daimler Gateway)
+• Environment preparation for SW building, and building SW.
+• SW flashing using Trace32/vFlash and acceptance test execution.
+• Appropriately document the releases.
+
+Tools and Technologies: CANoe, Jira, Doors, SVN, Trace32, CAPL, Batch script, Python
+
+SKILLS
+• Basic Knowledge in Autosar and Bootloader
+• Working knowledge in diagnostic protocol UDS (DTC, flashing process ...)
+• System testing and onboard communication
+• Programming and scripting skills in Python, CAPL, C#, C
+• Working knowledge in automotive networks (Automotive Ethernet, CAN, CANFD, LIN, Flexray)
+• Experienced with ALM and system engineering tools including IBM DOORS, Codebeamer, and Preevision
+
+EDUCATION AND CERTIFICATIONS
+Master's degree in engineering, Embedded systems
+National School of applied sciences (Fes, Morocco)
+
+ISTQB Certification Foundation Level
+
+LANGUAGES
+• English: Advanced
+• German: Intermediate
+• French: Advanced
+• Arabic: Native
